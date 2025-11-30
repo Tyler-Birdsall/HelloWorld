@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BuildServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d1892e0892332263a0e6b4727f75f6ae849886b")]
 [assembly: System.Reflection.AssemblyProductAttribute("BuildServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BuildServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
