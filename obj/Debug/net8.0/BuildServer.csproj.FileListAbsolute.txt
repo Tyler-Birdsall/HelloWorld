@@ -1,0 +1,14 @@
+/home/tybird/CS399/BuildServer/bin/Debug/net8.0/BuildServer
+/home/tybird/CS399/BuildServer/bin/Debug/net8.0/BuildServer.deps.json
+/home/tybird/CS399/BuildServer/bin/Debug/net8.0/BuildServer.runtimeconfig.json
+/home/tybird/CS399/BuildServer/bin/Debug/net8.0/BuildServer.dll
+/home/tybird/CS399/BuildServer/bin/Debug/net8.0/BuildServer.pdb
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/BuildServer.GeneratedMSBuildEditorConfig.editorconfig
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/BuildServer.AssemblyInfoInputs.cache
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/BuildServer.AssemblyInfo.cs
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/BuildServer.csproj.CoreCompileInputs.cache
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/BuildServer.dll
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/refint/BuildServer.dll
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/BuildServer.pdb
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/BuildServer.genruntimeconfig.cache
+/home/tybird/CS399/BuildServer/obj/Debug/net8.0/ref/BuildServer.dll
