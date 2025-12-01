@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/tybird/CS399/BuildServer/BuildServer.csproj",
-      "projectName": "BuildServer",
-      "projectPath": "/home/tybird/CS399/BuildServer/BuildServer.csproj",
+      "projectUniqueName": "/home/tybird/CS399/testing/HelloWorld/HelloWorld.csproj",
+      "projectName": "HelloWorld",
+      "projectPath": "/home/tybird/CS399/testing/HelloWorld/HelloWorld.csproj",
       "packagesPath": "/home/tybird/.nuget/packages/",
-      "outputPath": "/home/tybird/CS399/BuildServer/obj/",
+      "outputPath": "/home/tybird/CS399/testing/HelloWorld/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/tybird/.nuget/NuGet/NuGet.Config"
